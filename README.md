@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Dev Gaurh 👋
+# Hello, I'm Dev Gaurh 👋
 
 ### Business Growth Strategist | AI Product Builder | Founder
 
